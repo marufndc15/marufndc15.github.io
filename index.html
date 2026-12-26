@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="bn" data-language="bn" data-palette="burgundy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OrbivoLabs</title>
+<meta name="description" content="OrbivoLabs-এর সব Android অ্যাপ এক জায়গায়। All the Android apps of OrbivoLabs in one place.">
+<meta property="og:title" content="OrbivoLabs">
+<meta property="og:description" content="আমাদের সব অ্যাপ এক জায়গায়">
+<meta property="og:image" content="https://marufndc15.github.io/icon.png">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="tools">
+    <button class="palette round" aria-label="রং বদলান"><i></i></button>
+    <button class="language" role="switch" aria-checked="false" aria-label="ভাষা: বাংলা"><span>অ</span><span>A</span></button>
+  </div>
+  <div class="welcome">
+    <div class="intro">
+      <h1>Orbivo<span>Labs</span></h1>
+      <p class="tagline" lang="bn">আমাদের সব Android অ্যাপ এক জায়গায়। যেটা দরকার, সেটা নামিয়ে নিন।</p>
+      <p class="tagline" lang="en">All our Android apps in one place. Download the one you need.</p>
+      <a class="get" href="#apps">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="arrow" d="M12 4v15m-6-6 6 6 6-6"/></svg>
+        <span lang="bn">অ্যাপগুলো দেখুন</span><span lang="en">See the apps</span>
+      </a>
+      <div class="scan">
+        <img src="qr.svg" alt="QR">
+        <p lang="bn">পিসিতে আছেন? ফোনের ক্যামেরা দিয়ে স্ক্যান করলে পেজটা ফোনে খুলবে।</p>
+        <p lang="en">On a PC? Scan this with your phone's camera to open the page there.</p>
+      </div>
+    </div>
+    <svg id="orbit" viewBox="-54 -44 108 88" aria-hidden="true">
+      <defs>
+        <radialGradient id="glow"><stop offset="0" stop-color="#ffd9b8" stop-opacity=".34"/><stop offset="1" stop-color="#ffd9b8" stop-opacity="0"/></radialGradient>
+        <linearGradient id="copper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffeedd"/><stop offset=".5" stop-color="#efbd9b"/><stop offset="1" stop-color="#cf8268"/></linearGradient>
+        <linearGradient id="ring" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#efbd9b"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#efbd9b"/></linearGradient>
+        <mask id="crescent"><rect x="-50" y="-50" width="100" height="100" fill="#000"/><circle r="25" fill="#fff"/><circle cx="2.9" cy="-2.9" r="17" fill="#000"/><circle cx="17.7" cy="-17.700" r="8.400" fill="#000"/></mask>
+      </defs>
+      <circle r="42" fill="url(#glow)"/>
+      <g transform="rotate(-14)"><path d="M-44 0A44 13 0 0 1 44 0" fill="none" stroke="url(#ring)" stroke-width=".8" opacity=".45"/><g id="behind"></g></g>
+      <g id="moon"><rect x="-25" y="-25" width="50" height="50" fill="url(#copper)" mask="url(#crescent)"/><circle cx="17.700" cy="-17.700" r="5.100" fill="#fff0e2"/></g>
+      <g transform="rotate(-14)"><path d="M-44 0A44 13 0 0 0 44 0" fill="none" stroke="url(#ring)" stroke-width="1.100" stroke-linecap="round"/><g id="before"></g></g>
+    </svg>
+  </div>
+  <canvas id="scene" aria-hidden="true"></canvas>
+</header>
+
+<main>
+  <section id="apps">
+    <h2><span lang="bn">আমাদের অ্যাপ</span><span lang="en">Our apps</span></h2>
+    <!-- These cards show at once. page.js renews them from the apps' own pages and adds new apps by itself. -->
+    <ul class="folders">
+      <li data-app="tuitioni-site" data-palette="pacific-blue"><i class="back"></i><i class="sheet"></i><i class="sheet"></i><div class="front">
+        <img src="https://marufndc15.github.io/tuitioni-site/icon.png" alt="" width="72" height="72">
+        <h3>Tuitioni</h3>
+        <p lang="bn">টিউশনির সব হিসাব এক জায়গায়। গৃহশিক্ষক আর অভিভাবকের Android অ্যাপ।</p>
+        <p lang="en">All the records of private tuition in one place. An Android app for tutors and guardians.</p>
+        <div class="ways"><a class="load" href="https://github.com/marufndc15/tuitioni-site/releases/latest/download/tuitioni.apk"><span lang="bn">অ্যাপ নামান</span><span lang="en">Get the app</span></a><a class="more" href="https://marufndc15.github.io/tuitioni-site/"><span lang="bn">বিস্তারিত</span><span lang="en">Details</span></a></div>
+      </div></li>
+      <li data-app="prepora" data-palette="burgundy"><i class="back"></i><i class="sheet"></i><i class="sheet"></i><div class="front">
+        <img src="https://marufndc15.github.io/prepora/icon.png" alt="" width="72" height="72">
+        <h3>Prepora</h3>
+        <p lang="bn">পড়ার সব নোট, এক জায়গায়। বই নামান, পড়ুন আর দাগান, ইন্টারনেট ছাড়াও।</p>
+        <p lang="en">All your notes in one place. Download books, read them and mark them, also offline.</p>
+        <div class="ways"><a class="load" href="https://github.com/marufndc15/prepora/releases/latest/download/prepora.apk"><span lang="bn">অ্যাপ নামান</span><span lang="en">Get the app</span></a><a class="more" href="https://marufndc15.github.io/prepora/"><span lang="bn">বিস্তারিত</span><span lang="en">Details</span></a></div>
+      </div></li>
+      <li data-app="drive-storage-pool-site" data-palette="sierra-blue"><i class="back"></i><i class="sheet"></i><i class="sheet"></i><div class="front">
+        <img src="https://marufndc15.github.io/drive-storage-pool-site/icon.png" alt="" width="72" height="72">
+        <h3>Drive Pool</h3>
+        <p lang="bn">কয়েকজনের Google Drive-এর খালি জায়গা এক জায়গায় দেখার ও ব্যবহার করার Android অ্যাপ।</p>
+        <p lang="en">An Android app that joins the free space of several Google Drives into one pool.</p>
+        <div class="ways"><a class="load" href="https://github.com/marufndc15/drive-storage-pool-site/releases/latest/download/drive-pool.apk"><span lang="bn">অ্যাপ নামান</span><span lang="en">Get the app</span></a><a class="more" href="https://marufndc15.github.io/drive-storage-pool-site/"><span lang="bn">বিস্তারিত</span><span lang="en">Details</span></a></div>
+      </div></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span lang="bn">যেভাবে বসাবেন</span><span lang="en">How to install</span></h2>
+    <ol class="steps">
+      <li><span lang="bn">Android ফোনে পছন্দের অ্যাপের “অ্যাপ নামান” বোতামটি চাপুন।</span><span lang="en">On your Android phone, tap “Get the app” under the app you want.</span></li>
+      <li><span lang="bn">নামানো ফাইলটি খুলুন। ফোন “অজানা উৎস” থেকে বসানোর অনুমতি চাইলে এই ব্রাউজারকে অনুমতি দিন।</span><span lang="en">Open the downloaded file. If the phone asks, allow your browser to install apps.</span></li>
+      <li><span lang="bn">অ্যাপটা কী কী পারে আর আপনার তথ্য কীভাবে থাকে, তা “বিস্তারিত” চাপলে পাবেন।</span><span lang="en">Tap “Details” to read what an app does and what happens to your data.</span></li>
+    </ol>
+  </section>
+</main>
+<footer><span>OrbivoLabs</span></footer>
+<script src="dots.js"></script>
+<script src="page.js"></script>
+</body>
+</html>
