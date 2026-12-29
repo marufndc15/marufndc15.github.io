@@ -16,7 +16,7 @@ const remember = (key, value) => {
   } catch { /* It looks the same until the page is closed. */ }
 };
 
-const PALETTES = ["burgundy", "deep-purple", "sierra-blue", "pacific-blue", "alpine-green", "titanium"];
+const PALETTES = ["burgundy", "deep-purple", "sierra-blue", "pacific-blue", "alpine-green", "titanium", "copper"];
 const scene = dotScenes(document.querySelector("#scene"), { isLamp: true, first: 0 });
 
 function setPalette(name) {

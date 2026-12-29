@@ -9,6 +9,7 @@
 [data-palette="pacific-blue"] { --deep: #102b39; --main: #2a5469; --light: #47788f; --soft: #e1edf2; --page: #f3f8fa; }
 [data-palette="alpine-green"] { --deep: #1d2b20; --main: #3f5c45; --light: #63806a; --soft: #e6efe8; --page: #f5f9f6; }
 [data-palette="titanium"] { --deep: #37322c; --main: #675f55; --light: #877e72; --soft: #efebe5; --page: #f9f7f4; }
+[data-palette="copper"] { --deep: #3f1206; --main: #953816; --light: #cb602b; --soft: #fbe8dc; --page: #fdf7f3; }
 :root {
   color-scheme: light;
   --text: #1e1a1c;
